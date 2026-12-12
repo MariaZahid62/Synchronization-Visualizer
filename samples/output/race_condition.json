@@ -1,0 +1,14 @@
+{
+  "simulation": "Race Condition",
+  "elapsed": 0.5296995639801025,
+  "completed": 8000,
+  "throughput": 15102.900859288813,
+  "avg_wait": 0.0,
+  "max_wait": 0.0,
+  "starvation_events": 0,
+  "deadlocks": 0,
+  "counters": {},
+  "status": "Finished",
+  "notes": "no lock: expected 8000, got 2004, lost 5996",
+  "finished": true
+}

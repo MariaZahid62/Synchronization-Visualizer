@@ -1,0 +1,14 @@
+{
+  "simulation": "Dining Philosophers",
+  "elapsed": 2.4110755920410156,
+  "completed": 15,
+  "throughput": 6.2212898050625824,
+  "avg_wait": 0.09380905628204346,
+  "max_wait": 0.7417867183685303,
+  "starvation_events": 0,
+  "deadlocks": 0,
+  "counters": {},
+  "status": "Finished",
+  "notes": "mode: Safe: resource ordering; deadlocks detected: 0",
+  "finished": true
+}

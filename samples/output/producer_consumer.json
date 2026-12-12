@@ -1,0 +1,17 @@
+{
+  "simulation": "Producer-Consumer",
+  "elapsed": 2.436099052429199,
+  "completed": 30,
+  "throughput": 12.314770193800195,
+  "avg_wait": 0.02853127320607503,
+  "max_wait": 0.4970512390136719,
+  "starvation_events": 0,
+  "deadlocks": 0,
+  "counters": {
+    "produced": 15,
+    "consumed": 15
+  },
+  "status": "Finished",
+  "notes": "peak buffer fill 5/5",
+  "finished": true
+}

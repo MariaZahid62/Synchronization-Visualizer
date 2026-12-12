@@ -1,0 +1,14 @@
+{
+  "simulation": "Readers-Writers",
+  "elapsed": 3.1406960487365723,
+  "completed": 24,
+  "throughput": 7.641618172396731,
+  "avg_wait": 0.32705971598625183,
+  "max_wait": 0.6501107215881348,
+  "starvation_events": 0,
+  "deadlocks": 0,
+  "counters": {},
+  "status": "Finished",
+  "notes": "policy: Fair (FIFO); exclusion violations: 0",
+  "finished": true
+}

@@ -1,0 +1,1 @@
+{"simulation": "readers_writers", "policy": "fair", "ops_limit": 4, "speed": 5}
