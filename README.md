@@ -4,9 +4,8 @@ Interactive multithreaded Operating Systems simulation in Python - Bahria Univer
 ## Group members
 | Name | Roll no. |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Usman Ahmed | 134 |
+| Maria Zahid | 062 |
 
 ## Build and run (Ubuntu 22.04+)
 ```bash
