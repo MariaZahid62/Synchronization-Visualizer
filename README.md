@@ -7,6 +7,8 @@ Interactive multithreaded Operating Systems simulation in Python - Bahria Univer
 | Usman Ahmed | 134 |
 | Maria Zahid | 062 |
 
+Instructor Name: [Sabira Feroz]
+
 ## Build and run (Ubuntu 22.04+)
 ```bash
 sudo apt install make python3-tk python3-matplotlib python3-pil.imagetk
