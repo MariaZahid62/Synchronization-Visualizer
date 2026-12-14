@@ -7,7 +7,7 @@ Interactive multithreaded Operating Systems simulation in Python - Bahria Univer
 | Usman Ahmed | 134 |
 | Maria Zahid | 062 |
 
-Instructor Name: [Sabira Feroz]
+Instructor Name: Sabira Feroz
 
 ## Build and run (Ubuntu 22.04+)
 ```bash
